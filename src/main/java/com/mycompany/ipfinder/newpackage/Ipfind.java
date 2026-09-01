@@ -76,10 +76,12 @@ public class Ipfind extends javax.swing.JFrame {
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
                       // TODO add your handling code here:
                String s=ip.getText();
+                ip.setText("");
                try{
                   InetAddress ia=InetAddress.getByName(s);
                   String ipa=ia.getHostAddress();
                   JOptionPane.showMessageDialog(this,ipa);
+                  
                }catch(Exception e){
                     JOptionPane.showMessageDialog(this,e.toString());
                   
